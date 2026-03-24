@@ -1,0 +1,6 @@
+{
+  "Name": "Login-Tx-Assessment",
+  "ProjectType": "Library",
+  "Description": "Blank Library",
+  "MainFile": "NewActivity.xaml"
+}

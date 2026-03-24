@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Login  TX Assessment",
+  "Type": "App",
+  "Id": "K3hSA7Wik0aVeKjvD7Jp5g",
+  "Reference": "gVwmqGaYbk6Wm9FMTUkzmA/K3hSA7Wik0aVeKjvD7Jp5g",
+  "Created": "2026-03-24T09:42:02.4625581Z",
+  "Updated": "2026-03-24T09:42:02.4625581Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

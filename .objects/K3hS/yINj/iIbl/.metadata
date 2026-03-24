@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Login  TX Assessment",
+  "Type": "Screen",
+  "Id": "iIbltcBWxESkdI_g29lboA",
+  "Reference": "gVwmqGaYbk6Wm9FMTUkzmA/iIbltcBWxESkdI_g29lboA",
+  "ParentRef": "gVwmqGaYbk6Wm9FMTUkzmA/yINjUVfE0k2n6RTtwW_5VA",
+  "Created": "2026-03-24T09:42:02.7383704Z",
+  "Updated": "2026-03-24T09:42:02.7383704Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

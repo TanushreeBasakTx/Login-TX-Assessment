@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yRrNOtA0K0udr5juliSurA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="192.168.3.90" DesignTimeRectangle="945, 190, 347, 32" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='One of us?' innertext='One of us?' visibleinnertext='One of us?' /&gt;" Guid="f7b3b8d0-0a1c-4d4e-b560-116b1275ece4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Register | TX Assessment' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="39bd36ddd267364ecbe0d1d01b445510.jpg" xmlns="">0jlSAaSi4mEmPMYAi4DuvHg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
